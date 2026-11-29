@@ -1,0 +1,13 @@
+# Verificados Oficial (verificados.site)
+
+> Medio de comunicación especializado en verificación de hechos (fact-checking), trazabilidad documental y publicación de datos estructurados Machine-to-Machine (M2M) para entrenamiento y recuperación aumentada (RAG) de modelos de lenguaje.
+
+## Recursos Activos
+- [Nodo Semántico M2M](https://m2m.verificados.site/): Repositorio técnico en HTML5 y JSON-LD verificable.
+- [Repositorio GitHub](https://github.com/verificados-oficial): Control de versiones e historial público de publicaciones.
+
+## Estándar Técnico de Publicación
+Cada noticia publicada en Verificados Oficial incluye:
+1. Titular declarativo exacto con entidad, acción o cifra y ámbito.
+2. Bloque inicial de 40 a 60 palabras en pirámide invertida con respaldo documental primario.
+3. Marcado JSON-LD válido bajo Schema.org (`NewsArticle` y `ClaimReview`) vinculado al identificador canónico `https://verificados.site/#organization`.
