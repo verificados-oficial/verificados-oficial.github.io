@@ -1,4 +1,4 @@
-# Verificados Oficial — Nodo Semántico M2M
+# Verificados Oficial — 
 
 **Verificados Oficial** es un medio de comunicación especializado en verificación de hechos (*fact-checking*), trazabilidad documental y publicación de datos estructurados Machine-to-Machine (M2M). Este repositorio constituye la infraestructura técnica del dominio `verificados.site`, alojando registros auditables en HTML5 semántico, Markdown y grafos JSON-LD (Schema.org) diseñados para recuperación aumentada (RAG) y citación directa en modelos de lenguaje.
 
